@@ -242,6 +242,101 @@
       </a>
     </li>
   </ul>
+      
+<details>
+  <summary><strong>Read Enhancement Narrative</strong></summary>
+
+  <h3>Artifact Selection and Purpose</h3>
+  <p>
+    I created the Pirate Intelligent Agent in October
+    2026 for CS 370. The original Python notebook uses
+    a deep Q-network (DQN) to learn how to navigate a
+    maze and reach the treasure. I selected this project
+    to demonstrate my ability to evaluate different
+    algorithms and data structures.
+  </p>
+
+  <h3>Enhancements Completed</h3>
+  <p>
+    I implemented breadth-first search (BFS) using a
+    first-in, first-out queue, a visited set, and a
+    predecessor map to reconstruct the shortest path.
+    BFS has a time complexity of O(V + E) and an
+    auxiliary space complexity of O(V).
+  </p>
+
+  <h3>Testing and Performance Results</h3>
+
+  <table border="1" cellpadding="8"
+         style="border-collapse: collapse; width: 100%;">
+    <thead>
+      <tr>
+        <th>Testing Scenario</th>
+        <th>BFS Success</th>
+        <th>DQN Success</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Original Maze</td>
+        <td>50/50</td>
+        <td>50/50</td>
+      </tr>
+      <tr>
+        <td>Added Wall</td>
+        <td>3/3</td>
+        <td>1/3</td>
+      </tr>
+      <tr>
+        <td>Isolated Start</td>
+        <td>0/1</td>
+        <td>0/1</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    On the original maze, BFS achieved a median
+    evaluation time of 0.056 milliseconds compared
+    with 34.329 milliseconds for DQN. Both methods
+    achieved a median of 17 moves. These results
+    represent the specific experimental run, with
+    DQN training time measured separately.
+  </p>
+
+  <h3>Skills, Challenges, and Learning</h3>
+  <p>
+    One challenge was determining how to measure
+    unsuccessful navigation attempts. I learned
+    that failed attempts must still be considered
+    when evaluating execution time and success rates.
+    Adding a wall and testing an isolated starting
+    position helped demonstrate the importance of
+    evaluating algorithms under different conditions.
+  </p>
+
+  <h3>Connection to Course Outcomes</h3>
+  <p>
+    This enhancement addresses Outcome 2 through
+    technical documentation and communication,
+    Outcome 3 through algorithm evaluation and
+    computational trade-offs, and Outcome 4 through
+    the implementation and testing of appropriate
+    algorithms and data structures.
+  </p>
+
+  <h3>Generative AI Acknowledgment</h3>
+  <p>
+    I used OpenAI ChatGPT to assist with implementing
+    BFS, designing the comparison and tests, and
+    drafting this narrative.
+  </p>
+  <p>
+    OpenAI. (n.d.). ChatGPT [Large language model].
+    <a href="https://chatgpt.com/">https://chatgpt.com/</a>
+  </p>
+</details>
+
 </section>
     <section>
       <h2>Databases</h2>
