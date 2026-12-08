@@ -333,15 +333,146 @@
 </details>
 
 </section>
-    <section>
-      <h2>Databases</h2>
-      <h3>Grazioso Salvare Dashboard</h3>
-      <p>
-        This project uses Python and MongoDB to manage and
-        display rescue animal data. My planned enhancements
-        focus on query performance, validation, and security.
-      </p>
-    </section>
+  
+<section>
+  <h2>Databases</h2>
+  <h3>Grazioso Salvare Dashboard</h3>
+
+  <p>
+    Originally developed in CS 340, this project uses
+    Python, MongoDB, and Dash to retrieve and display
+    animal shelter records and support rescue
+    organizations in making informed decisions.
+  </p>
+
+  <p>
+    The database enhancement introduces server-side
+    pagination, separate rescue category filters,
+    compound indexing support, query validation,
+    secure credential management, and improved
+    error handling.
+  </p>
+
+  <h3>Project Files</h3>
+
+  <ul>
+    <li>
+      <a href="CS499_Milestone_Four_Database_Artifact.zip">
+        Download Original and Enhanced Source Code
+      </a>
+    </li>
+
+    <li>
+      <a href="CS499_Milestone_Four_Updated_Narrative.docx">
+        Download Enhancement Narrative
+      </a>
+    </li>
+  </ul>
+
+  <details>
+    <summary><strong>Read Enhancement Narrative</strong></summary>
+
+    <h3>Artifact Selection and Purpose</h3>
+    <p>
+      I selected the Grazioso Salvare Animal Shelter
+      Dashboard from CS 340 because it demonstrates
+      how database operations can support practical
+      organizational decisions. The original project
+      includes a Python CRUD module and an interactive
+      dashboard connected to MongoDB.
+    </p>
+
+    <h3>Enhancements Completed</h3>
+    <p>
+      The reconstructed enhancement introduces separate
+      rescue profiles, server-side pagination, matching
+      record counts, and a compound index creation method.
+      These changes are intended to improve database
+      organization, maintainability, and efficiency.
+    </p>
+
+    <h3>Database Security</h3>
+    <p>
+      The enhanced connection uses environment variables
+      instead of embedded credentials. Query validation
+      restricts supported fields and operators, while
+      safeguards reject empty update and delete filters
+      to reduce accidental bulk modifications.
+      Original credentials were redacted before publication.
+    </p>
+
+    <h3>Testing and Validation Results</h3>
+
+    <table border="1" cellpadding="8"
+           style="border-collapse: collapse; width: 100%;">
+      <thead>
+        <tr>
+          <th>Testing Category</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Automated Offline Tests</td>
+          <td>9 of 9 Passed</td>
+        </tr>
+        <tr>
+          <td>Python Syntax Compilation</td>
+          <td>Passed</td>
+        </tr>
+        <tr>
+          <td>Live MongoDB Integration</td>
+          <td>Not Verified</td>
+        </tr>
+        <tr>
+          <td>Dashboard Browser Testing</td>
+          <td>Not Verified</td>
+        </tr>
+        <tr>
+          <td>Live Index Performance</td>
+          <td>Not Verified</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Skills, Challenges, and Learning</h3>
+    <p>
+      This project strengthened my understanding of
+      database query design, secure database operations,
+      and the separation of database logic from the
+      user interface. It also reinforced the importance
+      of balancing query flexibility with security
+      restrictions. Indexes may improve query performance
+      but introduce additional storage and write overhead.
+    </p>
+
+    <h3>Connection to Course Outcomes</h3>
+    <p>
+      This enhancement supports Outcome 3 through
+      query design, pagination, and indexing trade-offs.
+      It supports Outcome 4 through the application of
+      MongoDB and Python development practices.
+      Outcome 5 is supported through credential
+      management, input validation, and protection
+      against unsafe database operations.
+    </p>
+
+    <h3>Limitations and Future Improvements</h3>
+    <p>
+      Live MongoDB integration, dashboard operation,
+      and index effectiveness remain to be verified.
+      The proposed rescue criteria also require
+      confirmation against the original client
+      requirements.
+    </p>
+
+    </p>
+
+    <p>
+      
+    </p>
+  </details>
+</section>
 
     <section>
       <h2>Professional Goals</h2>
